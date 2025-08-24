@@ -1,3 +1,5 @@
 text = "Ciao"
 
-print(text)
+final_text = text + " mondo"
+
+print(final_text)
